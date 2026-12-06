@@ -182,6 +182,12 @@ type DockArea struct {
 
 	// toggleVisible controls the leading dock toggle affordances.
 	toggleVisible bool
+
+	// closeLoneTab lets a lone group with a single visible panel show
+	// its tab close button (hosts that can close the last panel into an
+	// empty state, e.g. editors). Opt-in; dragging keeps the stricter
+	// lone-group rule regardless.
+	closeLoneTab bool
 }
 
 // NewDockArea creates an empty dock area with a center and no side docks.
@@ -388,6 +394,13 @@ func (d *DockArea) ToggleButtonVisible() bool { return d.toggleVisible }
 
 // SetToggleButtonVisible shows or hides every dock toggle affordance.
 func (d *DockArea) SetToggleButtonVisible(v bool) { d.toggleVisible = v }
+
+// CloseLoneTab reports whether lone single-tab groups show close buttons.
+func (d *DockArea) CloseLoneTab() bool { return d.closeLoneTab }
+
+// SetCloseLoneTab enables close buttons on the sole tab of a lone group
+// (which otherwise hides them because the group cannot drag).
+func (d *DockArea) SetCloseLoneTab(v bool) { d.closeLoneTab = v }
 
 // IsDockLocked reports whether the dock's tabs are locked in place.
 func (d *DockArea) IsDockLocked(placement string) bool {

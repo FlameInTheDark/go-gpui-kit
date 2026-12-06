@@ -1,6 +1,7 @@
 package component_test
 
 import (
+	"strings"
 	"testing"
 
 	kit "github.com/FlameInTheDark/go-gpui-kit/component"
@@ -151,6 +152,65 @@ func TestDockTabClose(t *testing.T) {
 	}
 	if tabs.ActiveIx != 0 {
 		t.Fatalf("active index after close = %d, want 0", tabs.ActiveIx)
+	}
+	hw.Close()
+}
+
+// TestDockTabCloseLastTabInLoneGroup: a single closable panel alone in
+// the center group renders its tab close button only when the host
+// opted in via SetCloseLoneTab (hosts can close the last panel into an
+// empty state); clicking it removes the panel.
+func TestDockTabCloseLastTabInLoneGroup(t *testing.T) {
+	_, handle, hw := dockOpenWindow(t, 400, 300)
+
+	closed := ""
+	dock := kit.NewDockArea().Width(400).Height(300)
+	solo := dock.RegisterPanel(&kit.DockPanel{Title: "Solo", Closable: true})
+	dock.SetCenter(kit.VSplit().
+		Child(kit.TabsLayout().Panel(solo), 0).
+		Tree(kit.RootKindSplit))
+	dock.OnPanelRemoved(func(panel kit.PanelID, _ *gpui.Window) {
+		if panel == solo {
+			closed = "solo"
+		}
+	})
+
+	dockSetRoot(handle, hw, func(w *gpui.Window) gpui.Element {
+		return elements.NewDiv().Size_Full().Child(dock)
+	})
+
+	// Opt-in off by default: no close button on the lone tab.
+	for _, hb := range handle.Window.RenderedHitboxes() {
+		if strings.Contains(hb.Key, "dock-tab-close") {
+			t.Fatal("close button rendered for lone tab without SetCloseLoneTab(true)")
+		}
+	}
+	dock.SetCloseLoneTab(true)
+	handle.Window.Draw()
+
+	var pos geometry.Point[geometry.Pixels]
+	found := false
+	for _, hb := range handle.Window.RenderedHitboxes() {
+		if strings.Contains(hb.Key, "dock-tab-close") {
+			pos = geometry.PointPixels(
+				hb.Bounds.Origin.X.AsF32()+hb.Bounds.Size.Width.AsF32()/2,
+				hb.Bounds.Origin.Y.AsF32()+hb.Bounds.Size.Height.AsF32()/2)
+			found = true
+			break
+		}
+	}
+	if !found {
+		t.Fatal("close button not rendered for the lone tab")
+	}
+	hw.DispatchInput(platform.MouseDownEvent{Button: platform.ButtonLeft, Position: pos, ClickCount: 1})
+	hw.DispatchInput(platform.MouseUpEvent{Button: platform.ButtonLeft, Position: pos, ClickCount: 1})
+	handle.Window.Draw()
+
+	if closed != "solo" {
+		t.Fatalf("OnPanelRemoved = %q, want solo", closed)
+	}
+	if panels := dock.Center().Panels(); len(panels) != 0 {
+		t.Fatalf("panels after close = %v, want []", panels)
 	}
 	hw.Close()
 }

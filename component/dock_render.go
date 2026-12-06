@@ -821,10 +821,14 @@ func (d *DockArea) renderTab(w *gpui.Window, node *PaneNode, panel PanelID, ix i
 	label.Child(elements.NewText(title))
 	header.Child(label)
 
-	// Close only when the panel and group rules allow it: the group must be
-	// draggable and the panel must opt in.
+	// Close only when the panel and group rules allow it: the panel must
+	// opt in, and the group must be draggable — or, when the host enabled
+	// SetCloseLoneTab, the group is alone with its single tab (hosts such
+	// as editors close the last panel into an empty state). Dragging
+	// keeps the stricter rule below.
 	groupDraggable := !collapsed && d.zoomNode == 0 && d.groupDraggable(node, placement)
-	if p != nil && p.Closable && groupDraggable {
+	tabClosable := groupDraggable || (d.closeLoneTab && !collapsed && d.zoomNode == 0 && d.groupAlone(node.ID))
+	if p != nil && p.Closable && tabClosable {
 		close := elements.NewDiv()
 		close.ID(idFor("dock-tab-close", fmt.Sprintf("%d-%d", node.ID, ix)))
 		cls := close.StyleRef()
