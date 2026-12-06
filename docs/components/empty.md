@@ -2,7 +2,7 @@
 
 Empty state.
 
-Source: `component/empty.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#empty--empty-state) · Example: [`component/nav_test.go`](../../component/nav_test.go)
+Source: `component/empty.go` · [All components](../COMPONENTS.md) · Example: [`component/nav_test.go`](../../component/nav_test.go)
 
 ## Usage
 

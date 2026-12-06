@@ -2,7 +2,7 @@
 
 Conversation rows and accent rails.
 
-Source: `component/marker.go`, `basic.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#marker--markerbar---conversation-rows-and-accent-rails) · Example: [`component/marker_test.go`](../../component/marker_test.go)
+Source: `component/marker.go`, `basic.go` · [All components](../COMPONENTS.md) · Example: [`component/marker_test.go`](../../component/marker_test.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Sliding child pages.
 
-Source: `component/carousel.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#carousel--sliding-child-pages) · Example: [`component/extra_components_test.go`](../../component/extra_components_test.go)
+Source: `component/carousel.go` · [All components](../COMPONENTS.md) · Example: [`component/extra_components_test.go`](../../component/extra_components_test.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Web page view.
 
-Source: `component/webview.go`, `html.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#webview--web-page-view) · Example: [`examples/webview/main.go`](../../examples/webview/main.go)
+Source: `component/webview.go`, `html.go` · [All components](../COMPONENTS.md) · Example: [`examples/webview/main.go`](../../examples/webview/main.go)
 
 ## Usage
 

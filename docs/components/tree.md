@@ -2,7 +2,7 @@
 
 Recursive tree view.
 
-Source: `component/tree.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#tree--recursive-tree-view) · Example: [`examples/editor/main.go`](../../examples/editor/main.go)
+Source: `component/tree.go` · [All components](../COMPONENTS.md) · Example: [`examples/editor/main.go`](../../examples/editor/main.go)
 
 ## Usage
 

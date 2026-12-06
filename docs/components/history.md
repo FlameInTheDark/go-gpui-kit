@@ -2,7 +2,7 @@
 
 Undo-redo stack.
 
-Source: `component/history.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#history--historybar--undo-redo-stack) · Example: [`component/dock_test.go`](../../component/dock_test.go)
+Source: `component/history.go` · [All components](../COMPONENTS.md) · Example: [`component/dock_test.go`](../../component/dock_test.go)
 
 ## Usage
 

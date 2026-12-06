@@ -2,7 +2,7 @@
 
 Filterable list.
 
-Source: `component/searchable_list.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#searchablelist--filterable-list) · Example: [`component/input_test.go`](../../component/input_test.go)
+Source: `component/searchable_list.go` · [All components](../COMPONENTS.md) · Example: [`component/input_test.go`](../../component/input_test.go)
 
 ## Usage
 

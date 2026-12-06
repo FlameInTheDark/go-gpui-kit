@@ -2,7 +2,7 @@
 
 Chat rows.
 
-Source: `component/message.go`, `message_scroller.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#message--messagescroller--chat-rows)
+Source: `component/message.go`, `message_scroller.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

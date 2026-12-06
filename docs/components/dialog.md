@@ -2,7 +2,7 @@
 
 Modal dialog.
 
-Source: `component/dialog.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#dialog--modal-dialog) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
+Source: `component/dialog.go` · [All components](../COMPONENTS.md) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
 
 ## Usage
 

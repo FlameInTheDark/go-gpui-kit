@@ -2,7 +2,7 @@
 
 Sidebar navigation menu.
 
-Source: `component/nav_list.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#navlist--sidebar-navigation-menu) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/nav_list.go` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

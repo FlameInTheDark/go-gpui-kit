@@ -2,7 +2,7 @@
 
 Month grid.
 
-Source: `component/calendar.go` (Go-side extra)` · Full API: [COMPONENTS.md](../COMPONENTS.md#calendar--month-grid) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/calendar.go` (Go-side extra)` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

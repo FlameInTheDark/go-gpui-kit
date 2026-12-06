@@ -2,7 +2,7 @@
 
 Label/value pairs.
 
-Source: `component/description_list.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#descriptionlist--labelvalue-pairs) · Example: [`component/nav_test.go`](../../component/nav_test.go)
+Source: `component/description_list.go` · [All components](../COMPONENTS.md) · Example: [`component/nav_test.go`](../../component/nav_test.go)
 
 ## Usage
 

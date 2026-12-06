@@ -2,7 +2,7 @@
 
 Numeric stepper.
 
-Source: `component/stepper.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#stepper--numeric-stepper)
+Source: `component/stepper.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

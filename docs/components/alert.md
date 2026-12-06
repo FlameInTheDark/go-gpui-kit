@@ -2,7 +2,7 @@
 
 Inline alert banner.
 
-Source: `component/alert.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#alert--inline-alert-banner)
+Source: `component/alert.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

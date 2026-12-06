@@ -2,7 +2,7 @@
 
 Unified diff renderer.
 
-Source: `component/diff.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#diff--unified-diff-renderer) · Example: [`examples/tig/main.go`](../../examples/tig/main.go)
+Source: `component/diff.go` · [All components](../COMPONENTS.md) · Example: [`examples/tig/main.go`](../../examples/tig/main.go)
 
 ## Usage
 

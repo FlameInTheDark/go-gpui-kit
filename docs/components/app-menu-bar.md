@@ -2,7 +2,7 @@
 
 The application menu bar for Windows and Linux: a row of headings, each opening a PopupMenu. Clicking a heading toggles its menu, hovering another heading while a menu is open switches to it, and Left/Right inside an open menu move between menus. Create it once outside render.
 
-Source: `component/app_menu_bar.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#appmenubar--application-menu-bar) · Example: `examples/menu`
+Source: `component/app_menu_bar.go` · [All components](../COMPONENTS.md) · Example: `examples/menu`
 
 ## Usage
 

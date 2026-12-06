@@ -2,7 +2,7 @@
 
 Edge slide-over panel.
 
-Source: `component/sheet.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#sheet--edge-slide-over-panel) · Example: [`examples/dialog_overlay/main.go`](../../examples/dialog_overlay/main.go)
+Source: `component/sheet.go` · [All components](../COMPONENTS.md) · Example: [`examples/dialog_overlay/main.go`](../../examples/dialog_overlay/main.go)
 
 ## Usage
 

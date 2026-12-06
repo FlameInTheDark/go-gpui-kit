@@ -2,7 +2,7 @@
 
 Spinning loader.
 
-Source: `component/spinner.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#spinner--spinning-loader)
+Source: `component/spinner.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

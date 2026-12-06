@@ -1,0 +1,51 @@
+name: Release
+
+# Semantic Release: every push to main runs the full CI gate, then
+# semantic-release looks at the Conventional Commits since the last tag
+# and, if any of them warrant a release, in one go:
+#   - bumps the version (feat -> minor, fix -> patch, BREAKING CHANGE -> major)
+#   - updates CHANGELOG.md
+#   - commits it back to main and tags vX.Y.Z
+#   - publishes the GitHub release with generated notes
+# Commits that don't warrant a release (docs, chore, test, refactor, ...)
+# simply produce no release. See .releaserc.json.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Report the next version without publishing anything"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write # push the release commit + tag, create the GitHub release
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false # never cancel a release halfway through
+
+jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    name: semantic-release
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # semantic-release needs full history and tags
+
+      - uses: cycjimmy/semantic-release-action@v4
+        with:
+          dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+          extra_plugins: |
+            @semantic-release/changelog
+            @semantic-release/git
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

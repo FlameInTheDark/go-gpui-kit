@@ -2,7 +2,7 @@
 
 Small pill.
 
-Source: `component/badge.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#badge--small-pill) · Example: [`component/button_test.go`](../../component/button_test.go)
+Source: `component/badge.go` · [All components](../COMPONENTS.md) · Example: [`component/button_test.go`](../../component/button_test.go)
 
 ## Usage
 

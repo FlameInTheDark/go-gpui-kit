@@ -2,7 +2,7 @@
 
 Confirmation dialog.
 
-Source: `component/alert_dialog.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#alertdialog--confirmation-dialog)
+Source: `component/alert_dialog.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

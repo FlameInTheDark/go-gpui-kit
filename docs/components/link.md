@@ -2,7 +2,7 @@
 
 Themed link.
 
-Source: `component/basic.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#link--themed-link) · Example: [`examples/link_tooltip/main.go`](../../examples/link_tooltip/main.go)
+Source: `component/basic.go` · [All components](../COMPONENTS.md) · Example: [`examples/link_tooltip/main.go`](../../examples/link_tooltip/main.go)
 
 ## Usage
 

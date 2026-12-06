@@ -2,7 +2,7 @@
 
 Chat bubble.
 
-Source: `component/bubble.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#bubble--chat-bubble)
+Source: `component/bubble.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

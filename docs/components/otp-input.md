@@ -2,7 +2,7 @@
 
 Per-cell code entry.
 
-Source: `component/otp_input.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#otp-input--per-cell-code-entry) · Example: [`component/input_test.go`](../../component/input_test.go)
+Source: `component/otp_input.go` · [All components](../COMPONENTS.md) · Example: [`component/input_test.go`](../../component/input_test.go)
 
 ## Usage
 

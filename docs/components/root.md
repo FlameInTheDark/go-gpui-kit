@@ -2,7 +2,7 @@
 
 Window root wrapper.
 
-Source: `component/root.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#root--window-root-wrapper)
+Source: `component/root.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

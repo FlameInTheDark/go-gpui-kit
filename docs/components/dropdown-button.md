@@ -2,7 +2,7 @@
 
 Button with popup menu.
 
-Source: `component/dropdown_button.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#dropdownbutton--button-with-popup-menu) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/dropdown_button.go` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Copy button.
 
-Source: `component/clipboard.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#clipboard--copy-button) · Example: [`component/extra_components_test.go`](../../component/extra_components_test.go)
+Source: `component/clipboard.go` · [All components](../COMPONENTS.md) · Example: [`component/extra_components_test.go`](../../component/extra_components_test.go)
 
 ## Usage
 

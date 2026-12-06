@@ -2,7 +2,7 @@
 
 Single-line text input.
 
-Source: `component/input.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#input--single-line-text-input) · Example: [`examples/input/main.go`](../../examples/input/main.go)
+Source: `component/input.go` · [All components](../COMPONENTS.md) · Example: [`examples/input/main.go`](../../examples/input/main.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Sidebar container.
 
-Source: `component/sidebar.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#sidebar--sidebar-container) · Example: [`examples/sidebar/main.go`](../../examples/sidebar/main.go)
+Source: `component/sidebar.go` · [All components](../COMPONENTS.md) · Example: [`examples/sidebar/main.go`](../../examples/sidebar/main.go)
 
 ## Usage
 

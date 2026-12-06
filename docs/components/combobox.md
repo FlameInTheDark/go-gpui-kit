@@ -2,7 +2,7 @@
 
 Editable input with options popup.
 
-Source: `component/combobox.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#combobox--editable-input-with-options-popup)
+Source: `component/combobox.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

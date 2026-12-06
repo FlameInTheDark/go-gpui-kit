@@ -2,7 +2,7 @@
 
 Input with addons.
 
-Source: `component/input_group.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#inputgroup--input-with-addons)
+Source: `component/input_group.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Question form.
 
-Source: `component/questionnaire.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#questionnaire--question-form) · Example: [`component/extra_components_test.go`](../../component/extra_components_test.go)
+Source: `component/questionnaire.go` · [All components](../COMPONENTS.md) · Example: [`component/extra_components_test.go`](../../component/extra_components_test.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Star rating.
 
-Source: `component/rating.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#rating--star-rating)
+Source: `component/rating.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

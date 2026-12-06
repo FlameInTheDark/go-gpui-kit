@@ -2,7 +2,7 @@
 
 On/off switch.
 
-Source: `component/switch.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#switch--onoff-switch) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
+Source: `component/switch.go` · [All components](../COMPONENTS.md) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
 
 ## Usage
 

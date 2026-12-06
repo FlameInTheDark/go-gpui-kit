@@ -2,7 +2,7 @@
 
 Loading placeholder.
 
-Source: `component/skeleton.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#skeleton--loading-placeholder)
+Source: `component/skeleton.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

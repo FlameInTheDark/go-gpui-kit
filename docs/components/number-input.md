@@ -2,7 +2,7 @@
 
 Numeric input with steppers.
 
-Source: `component/number_input.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#numberinput--numeric-input-with-steppers) · Example: [`component/input_test.go`](../../component/input_test.go)
+Source: `component/number_input.go` · [All components](../COMPONENTS.md) · Example: [`component/input_test.go`](../../component/input_test.go)
 
 ## Usage
 

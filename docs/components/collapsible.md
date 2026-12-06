@@ -2,7 +2,7 @@
 
 Single toggleable section.
 
-Source: `component/collapsible.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#collapsible--single-toggleable-section) · Example: [`component/nav_test.go`](../../component/nav_test.go)
+Source: `component/collapsible.go` · [All components](../COMPONENTS.md) · Example: [`component/nav_test.go`](../../component/nav_test.go)
 
 ## Usage
 

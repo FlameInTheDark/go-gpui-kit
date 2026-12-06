@@ -2,7 +2,7 @@
 
 Push button.
 
-Source: `component/button.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#button--push-button) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
+Source: `component/button.go` · [All components](../COMPONENTS.md) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
 
 ## Usage
 

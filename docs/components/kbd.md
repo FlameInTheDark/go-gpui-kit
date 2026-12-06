@@ -2,7 +2,7 @@
 
 Keyboard shortcut chip.
 
-Source: `component/basic.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#kbd--keyboard-shortcut-chip)
+Source: `component/basic.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

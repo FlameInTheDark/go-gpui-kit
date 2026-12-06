@@ -2,7 +2,7 @@
 
 Removable chip.
 
-Source: `component/tag.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#tag--removable-chip) · Example: [`component/button_test.go`](../../component/button_test.go)
+Source: `component/tag.go` · [All components](../COMPONENTS.md) · Example: [`component/button_test.go`](../../component/button_test.go)
 
 ## Usage
 

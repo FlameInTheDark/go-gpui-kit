@@ -2,7 +2,7 @@
 
 Labeled form rows.
 
-Source: `component/form.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#form--field--labeled-form-rows) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
+Source: `component/form.go` · [All components](../COMPONENTS.md) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
 
 ## Usage
 

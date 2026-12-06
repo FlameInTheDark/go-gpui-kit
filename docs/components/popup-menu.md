@@ -2,7 +2,7 @@
 
 A floating menu surface with keyboard navigation: standard items, separators, labels, links, custom-element items and nested submenus. It is normally hosted by DropdownMenu, AppMenuBar or Popover, but can also be mounted directly while open.
 
-Source: `component/popup_menu.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#popupmenu--popup-menu-surface) · Example: `examples/menu`
+Source: `component/popup_menu.go` · [All components](../COMPONENTS.md) · Example: `examples/menu`
 
 ## Usage
 

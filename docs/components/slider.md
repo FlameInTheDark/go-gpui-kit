@@ -2,7 +2,7 @@
 
 Value slider.
 
-Source: `component/slider.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#slider--value-slider) · Example: [`examples/brush/main.go`](../../examples/brush/main.go)
+Source: `component/slider.go` · [All components](../COMPONENTS.md) · Example: [`examples/brush/main.go`](../../examples/brush/main.go)
 
 ## Usage
 

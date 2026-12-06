@@ -2,7 +2,7 @@
 
 Dockable panel tree.
 
-Source: `component/dock.go`, `dock_layout.go`, `dock_state.go`, `dock_render.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#dock--dockable-panel-tree) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/dock.go`, `dock_layout.go`, `dock_state.go`, `dock_render.go` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

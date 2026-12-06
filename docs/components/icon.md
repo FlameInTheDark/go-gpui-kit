@@ -2,7 +2,7 @@
 
 A standalone icon element: a named lucide icon, an asset path, or raw SVG bytes, sized and colored like the icons components draw inside their own controls.
 
-Source: `component/icon.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#icon--standalone-icon-element)
+Source: `component/icon.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

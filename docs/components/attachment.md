@@ -2,7 +2,7 @@
 
 File chip.
 
-Source: `component/attachment.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#attachment--file-chip) · Example: [`component/data_test.go`](../../component/data_test.go)
+Source: `component/attachment.go` · [All components](../COMPONENTS.md) · Example: [`component/data_test.go`](../../component/data_test.go)
 
 ## Usage
 

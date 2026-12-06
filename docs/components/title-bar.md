@@ -2,7 +2,7 @@
 
 Window title bar.
 
-Source: `component/title_bar.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#titlebar--window-title-bar) · Example: [`examples/window_title/main.go`](../../examples/window_title/main.go)
+Source: `component/title_bar.go` · [All components](../COMPONENTS.md) · Example: [`examples/window_title/main.go`](../../examples/window_title/main.go)
 
 ## Usage
 

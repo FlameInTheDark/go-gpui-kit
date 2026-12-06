@@ -2,7 +2,7 @@
 
 Scatter plot.
 
-Source: `component/plot.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#plot--scatter-plot) · Example: [`component/data_test.go`](../../component/data_test.go)
+Source: `component/plot.go` · [All components](../COMPONENTS.md) · Example: [`component/data_test.go`](../../component/data_test.go)
 
 ## Usage
 

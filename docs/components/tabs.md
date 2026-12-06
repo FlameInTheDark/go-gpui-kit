@@ -2,7 +2,7 @@
 
 Tab bar + content.
 
-Source: `component/tabs.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#tabs--tab-bar--content) · Example: [`examples/syntect/main.go`](../../examples/syntect/main.go)
+Source: `component/tabs.go` · [All components](../COMPONENTS.md) · Example: [`examples/syntect/main.go`](../../examples/syntect/main.go)
 
 ## Usage
 

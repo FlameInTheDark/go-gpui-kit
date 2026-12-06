@@ -2,7 +2,7 @@
 
 Exclusive choice.
 
-Source: `component/radio.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#radio--radiogroup--exclusive-choice) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
+Source: `component/radio.go` · [All components](../COMPONENTS.md) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
 
 ## Usage
 

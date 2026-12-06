@@ -2,7 +2,7 @@
 
 Progress bar.
 
-Source: `component/progress.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#progress--progress-bar) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/progress.go` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

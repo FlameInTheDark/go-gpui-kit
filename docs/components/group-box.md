@@ -2,7 +2,7 @@
 
 Titled section.
 
-Source: `component/group_box.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#groupbox--titled-section) · Example: [`component/nav_test.go`](../../component/nav_test.go)
+Source: `component/group_box.go` · [All components](../COMPONENTS.md) · Example: [`component/nav_test.go`](../../component/nav_test.go)
 
 ## Usage
 

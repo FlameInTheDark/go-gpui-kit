@@ -2,7 +2,7 @@
 
 Line / bar / pie / area.
 
-Source: `component/chart.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#chart--line--bar--pie--area) · Example: [`examples/system_monitor/main.go`](../../examples/system_monitor/main.go)
+Source: `component/chart.go` · [All components](../COMPONENTS.md) · Example: [`examples/system_monitor/main.go`](../../examples/system_monitor/main.go)
 
 ## Usage
 

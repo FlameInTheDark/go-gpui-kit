@@ -2,7 +2,7 @@
 
 Anchored floating panel.
 
-Source: `component/popover.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#popover--anchored-floating-panel)
+Source: `component/popover.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

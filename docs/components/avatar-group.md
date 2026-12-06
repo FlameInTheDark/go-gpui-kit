@@ -2,7 +2,7 @@
 
 Initials or image circle.
 
-Source: `component/avatar.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#avatar--avatargroup--initials-or-image-circle) · Example: [`component/button_test.go`](../../component/button_test.go)
+Source: `component/avatar.go` · [All components](../COMPONENTS.md) · Example: [`component/button_test.go`](../../component/button_test.go)
 
 ## Usage
 

@@ -16,10 +16,7 @@
 //
 // The root package itself intentionally carries no widgets; it exists so
 // examples and applications can reference the kit under a single import
-// path and to pin the library version:
-//
-//	kit.Version // "0.1.0"
-//
+// path. The library version lives in the release tags, not in code.
 // # Quick start
 //
 // Activate a theme once at startup (all components read the active theme
@@ -73,11 +70,9 @@
 // small interfaces (component.Disableable, component.Selectable) so generic
 // code can disable or select any component that supports it.
 //
-// See README.md for the full component table, docs/COMPONENTS.md for the
-// per-component reference and docs/usage.md for headless testing, theming
-// and contributor notes. This module ships standalone commands under
+// See docs/COMPONENTS.md for the component catalog (grouped by job,
+// each entry links to a page with an example and the full setter list)
+// and docs/usage.md for headless testing, theming and contributor notes.
+// This module ships standalone commands under
 // examples/; run any of them with go run ./examples/<name>.
 package kit
-
-// Version is the released version of go-gpui-kit.
-const Version = "0.1.0"

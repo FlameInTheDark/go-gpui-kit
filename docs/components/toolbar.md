@@ -2,7 +2,7 @@
 
 Action strip.
 
-Source: `component/toolbar.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#toolbar--action-strip) · Example: [`component/nav_test.go`](../../component/nav_test.go)
+Source: `component/toolbar.go` · [All components](../COMPONENTS.md) · Example: [`component/nav_test.go`](../../component/nav_test.go)
 
 ## Usage
 

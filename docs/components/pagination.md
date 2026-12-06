@@ -2,7 +2,7 @@
 
 Page selector.
 
-Source: `component/pagination.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#pagination--page-selector) · Example: [`component/nav_test.go`](../../component/nav_test.go)
+Source: `component/pagination.go` · [All components](../COMPONENTS.md) · Example: [`component/nav_test.go`](../../component/nav_test.go)
 
 ## Usage
 

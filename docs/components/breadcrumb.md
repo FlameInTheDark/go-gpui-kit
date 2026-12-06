@@ -2,7 +2,7 @@
 
 Path trail.
 
-Source: `component/breadcrumb.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#breadcrumb--path-trail) · Example: [`component/nav_test.go`](../../component/nav_test.go)
+Source: `component/breadcrumb.go` · [All components](../COMPONENTS.md) · Example: [`component/nav_test.go`](../../component/nav_test.go)
 
 ## Usage
 

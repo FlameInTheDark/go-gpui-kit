@@ -2,7 +2,7 @@
 
 Command palette.
 
-Source: `component/command.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#command--command-palette)
+Source: `component/command.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

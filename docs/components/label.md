@@ -2,7 +2,7 @@
 
 Styled text.
 
-Source: `component/label.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#label--styled-text) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
+Source: `component/label.go` · [All components](../COMPONENTS.md) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
 
 ## Usage
 

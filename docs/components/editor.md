@@ -2,7 +2,7 @@
 
 Code editor surface.
 
-Source: `component/editor.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#editor--code-editor-surface) · Example: [`examples/editor/main.go`](../../examples/editor/main.go)
+Source: `component/editor.go` · [All components](../COMPONENTS.md) · Example: [`examples/editor/main.go`](../../examples/editor/main.go)
 
 ## Usage
 

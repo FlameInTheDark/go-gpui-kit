@@ -2,7 +2,7 @@
 
 Scroll container.
 
-Source: `component/scrollable.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#scrollable--scroll-container) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/scrollable.go` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

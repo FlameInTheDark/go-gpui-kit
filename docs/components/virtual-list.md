@@ -2,7 +2,7 @@
 
 Virtualized list.
 
-Source: `component/virtual_list.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#virtuallist--virtualized-list) · Example: [`component/dock_test.go`](../../component/dock_test.go)
+Source: `component/virtual_list.go` · [All components](../COMPONENTS.md) · Example: [`component/dock_test.go`](../../component/dock_test.go)
 
 ## Usage
 

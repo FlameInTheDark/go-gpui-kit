@@ -2,7 +2,7 @@
 
 A right-click menu backed by PopupMenu: wrap content and a right-press (or long-press touch) opens a keyboard-navigable menu at the pointer. Dismissing (activation, Escape, outside press) restores the focus held before opening, wheel input over the menu never scrolls the content behind it, and an empty menu never opens — the press falls through to an enclosing trigger. Create it once outside render, like every stateful kit component.
 
-Source: `component/context_menu.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#contextmenu--right-click-menu) · Example: `examples/context_menu` (mirrors upstream's `dialog_overlay` right-click area, plus per-row file menus)
+Source: `component/context_menu.go` · [All components](../COMPONENTS.md) · Example: `examples/context_menu` (mirrors upstream's `dialog_overlay` right-click area, plus per-row file menus)
 
 ## Usage
 

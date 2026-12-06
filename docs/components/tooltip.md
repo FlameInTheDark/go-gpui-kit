@@ -2,7 +2,7 @@
 
 Hover tooltip.
 
-Source: `component/tooltip_component.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#tooltip--hover-tooltip) · Example: [`examples/link_tooltip/main.go`](../../examples/link_tooltip/main.go)
+Source: `component/tooltip_component.go` · [All components](../COMPONENTS.md) · Example: [`examples/link_tooltip/main.go`](../../examples/link_tooltip/main.go)
 
 ## Usage
 

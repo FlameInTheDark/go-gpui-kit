@@ -2,7 +2,7 @@
 
 Hover-revealed card.
 
-Source: `component/hover_card.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#hovercard--hover-revealed-card)
+Source: `component/hover_card.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 

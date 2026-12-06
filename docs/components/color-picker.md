@@ -2,7 +2,7 @@
 
 Saturation / hue / alpha picker.
 
-Source: `component/color_picker.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#colorpicker--saturation--hue--alpha-picker) · Example: [`component/color_picker_test.go`](../../component/color_picker_test.go)
+Source: `component/color_picker.go` · [All components](../COMPONENTS.md) · Example: [`component/color_picker_test.go`](../../component/color_picker_test.go)
 
 ## Usage
 

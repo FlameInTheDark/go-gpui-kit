@@ -2,7 +2,7 @@
 
 Data table.
 
-Source: `component/table.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#table--data-table) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/table.go` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

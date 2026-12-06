@@ -2,7 +2,7 @@
 
 Toasts.
 
-Source: `component/notification.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#notification--notifications--toasts) · Example: [`component/form_notification_test.go`](../../component/form_notification_test.go)
+Source: `component/notification.go` · [All components](../COMPONENTS.md) · Example: [`component/form_notification_test.go`](../../component/form_notification_test.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Dropdown selection.
 
-Source: `component/select.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#select--dropdown-selection) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/select.go` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Explicit cell grid.
 
-Source: `component/grid_layout.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#grid--explicit-cell-grid) · Example: [`component/dock_test.go`](../../component/dock_test.go)
+Source: `component/grid_layout.go` · [All components](../COMPONENTS.md) · Example: [`component/dock_test.go`](../../component/dock_test.go)
 
 ## Usage
 

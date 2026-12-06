@@ -2,7 +2,7 @@
 
 Stack of collapsible items.
 
-Source: `component/accordion.go` · single-open by default, optional multi-open.` · Full API: [COMPONENTS.md](../COMPONENTS.md#accordion--stack-of-collapsible-items) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
+Source: `component/accordion.go` · single-open by default, optional multi-open.` · [All components](../COMPONENTS.md) · Example: [`examples/dock/main.go`](../../examples/dock/main.go)
 
 ## Usage
 

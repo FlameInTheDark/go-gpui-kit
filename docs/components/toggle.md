@@ -2,7 +2,7 @@
 
 Pressed-state buttons.
 
-Source: `component/toggle.go`, `toggle_group.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#toggle--togglegroup--pressed-state-buttons) · Example: [`component/button_test.go`](../../component/button_test.go)
+Source: `component/toggle.go`, `toggle_group.go` · [All components](../COMPONENTS.md) · Example: [`component/button_test.go`](../../component/button_test.go)
 
 ## Usage
 

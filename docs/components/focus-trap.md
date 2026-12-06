@@ -2,7 +2,7 @@
 
 Tab focus container.
 
-Source: `component/focus_trap.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#focustrap--tab-focus-container) · Example: [`examples/focus_trap/main.go`](../../examples/focus_trap/main.go)
+Source: `component/focus_trap.go` · [All components](../COMPONENTS.md) · Example: [`examples/focus_trap/main.go`](../../examples/focus_trap/main.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Multi-line editor.
 
-Source: `component/textarea.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#textarea--multi-line-editor) · Example: [`examples/html/main.go`](../../examples/html/main.go)
+Source: `component/textarea.go` · [All components](../COMPONENTS.md) · Example: [`examples/html/main.go`](../../examples/html/main.go)
 
 ## Usage
 

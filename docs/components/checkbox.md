@@ -2,7 +2,7 @@
 
 Labeled checkbox.
 
-Source: `component/checkbox.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#checkbox--labeled-checkbox) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
+Source: `component/checkbox.go` · [All components](../COMPONENTS.md) · Example: [`examples/ai_recipes/main.go`](../../examples/ai_recipes/main.go)
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Settings row.
 
-Source: `component/setting.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#setting--settings-row) · Example: [`component/extra_components_test.go`](../../component/extra_components_test.go)
+Source: `component/setting.go` · [All components](../COMPONENTS.md) · Example: [`component/extra_components_test.go`](../../component/extra_components_test.go)
 
 ## Usage
 

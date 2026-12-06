@@ -2,7 +2,7 @@
 
 Selectable rendered text.
 
-Source: `component/text_view.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#textview--selectable-rendered-text) · Example: [`examples/touch_selection/main.go`](../../examples/touch_selection/main.go)
+Source: `component/text_view.go` · [All components](../COMPONENTS.md) · Example: [`examples/touch_selection/main.go`](../../examples/touch_selection/main.go)
 
 ## Usage
 

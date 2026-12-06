@@ -2,7 +2,7 @@
 
 A trigger plus an anchored PopupMenu: clicking the trigger toggles the menu below it, a press outside closes it, and Escape/activation dismiss through the PopupMenu (focus returns to whatever held it before opening). Create it once outside render; the menu instance is reused across opens.
 
-Source: `component/dropdown_menu.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#dropdownmenu--trigger-with-popup-menu) · Example: `examples/menu`
+Source: `component/dropdown_menu.go` · [All components](../COMPONENTS.md) · Example: `examples/menu`
 
 ## Usage
 

@@ -2,7 +2,7 @@
 
 Animated placeholder.
 
-Source: `component/shimmer.go` · Full API: [COMPONENTS.md](../COMPONENTS.md#shimmer--animated-placeholder)
+Source: `component/shimmer.go` · [All components](../COMPONENTS.md)
 
 ## Usage
 
