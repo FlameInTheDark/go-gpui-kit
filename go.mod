@@ -6,7 +6,7 @@ require (
 	github.com/FlameInTheDark/go-gpui v1.4.0
 	github.com/alecthomas/chroma/v2 v2.27.0
 	github.com/rivo/uniseg v0.4.7
-	golang.org/x/net v0.34.0
+	golang.org/x/net v0.55.0
 )
 
 require (
