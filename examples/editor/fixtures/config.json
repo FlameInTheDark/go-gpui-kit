@@ -1,0 +1,11 @@
+{
+  "name": "go-gpui-kit",
+  "version": "1.0.0",
+  "components": 96,
+  "themes": ["light", "dark"],
+  "features": {
+    "codeEditor": true,
+    "syntaxHighlight": true,
+    "lsp": true
+  }
+}
