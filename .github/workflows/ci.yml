@@ -9,9 +9,9 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+# No concurrency block on purpose: this workflow runs twice on a push to
+# main (standalone, and called by release.yml), and a shared group would
+# make the two runs cancel each other.
 
 jobs:
   test:

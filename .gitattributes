@@ -1,0 +1,4 @@
+# Always check out files with LF line endings, on every platform and
+# regardless of the user's/git's core.autocrlf setting. Without this,
+# Windows checkouts get CRLF and `gofmt -l` flags every Go file.
+* text=auto eol=lf
